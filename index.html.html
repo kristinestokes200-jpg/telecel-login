@@ -1,0 +1,152 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Telecel Play - Login</title>  
+  <style>  
+    * {  
+      margin: 0;  
+      padding: 0;  
+      box-sizing: border-box;  
+    }  
+    body {  
+      font-family: 'Segoe UI', Arial, sans-serif;  
+      background: linear-gradient(135deg, #003087, #00b0f0);  
+      height: 100vh;  
+      display: flex;  
+      align-items: center;  
+      justify-content: center;  
+      color: #333;  
+    }  
+    .container {  
+      background: white;  
+      padding: 35px 25px;  
+      border-radius: 20px;  
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);  
+      width: 100%;  
+      max-width: 420px;  
+      text-align: center;  
+    }  
+    .logo {  
+      font-size: 34px;  
+      font-weight: bold;  
+      margin-bottom: 4px;  
+    }  
+    .logo span {  
+      color: #003087;     /* Blue */  
+    }  
+    .logo span.red {  
+      color: #e30613;     /* Telecel Red */  
+    }  
+    .subtitle {  
+      color: #555;  
+      font-size: 15px;  
+      margin-bottom: 35px;  
+    }  
+    h2 {  
+      font-size: 26px;  
+      color: #222;  
+      margin-bottom: 10px;  
+    }  
+    p {  
+      color: #666;  
+      margin-bottom: 30px;  
+      font-size: 15.5px;  
+    }  
+    input {  
+      width: 100%;  
+      padding: 16px 18px;  
+      margin: 12px 0;  
+      border: 2px solid #ddd;  
+      border-radius: 12px;  
+      font-size: 16px;  
+      background: #f9f9f9;  
+    }  
+    input:focus {  
+      outline: none;  
+      border-color: #e30613;  
+      box-shadow: 0 0 0 4px rgba(227, 6, 19, 0.15);  
+    }  
+    .forgot {  
+      display: block;  
+      margin: 12px 0 25px;  
+      color: #003087;  
+      text-decoration: none;  
+      font-size: 14.5px;  
+    }  
+    button {  
+      width: 100%;  
+      padding: 17px;  
+      background: #e30613;        /* Red button like the "Apply Now" */  
+      color: white;  
+      border: none;  
+      border-radius: 12px;  
+      font-size: 17.5px;  
+      font-weight: 600;  
+      cursor: pointer;  
+      margin-top: 8px;  
+    }  
+    button:hover {  
+      background: #c00410;  
+    }  
+    .register {  
+      margin-top: 35px;  
+      font-size: 15px;  
+      color: #444;  
+    }  
+    .register a {  
+      color: #003087;  
+      text-decoration: none;  
+      font-weight: 600;  
+    }  
+    .note {  
+      margin-top: 45px;  
+      font-size: 13px;  
+      color: #777;  
+    }  
+  </style>  
+</head>  
+<body>  
+  <div class="container">  
+    <!-- TelecelPlay Logo with Red + Blue -->  
+    <div class="logo">  
+      <span>Telecel</span><span class="red">Play</span>  
+    </div>  
+    <div class="subtitle">play.telecel.com.gh</div>  
+  
+    <h2>Welcome Back</h2>  
+    <p>Sign in to access your Telecel Play account</p>  
+  
+    <form id="loginForm">  
+      <input type="tel" id="phone" placeholder="Telecel Number (e.g. 0501234567)" required>  
+      <input type="password" id="password" placeholder="Password" required>  
+  
+      <a href="#" class="forgot">Forgot your password?</a>  
+  
+      <button type="submit">Continue</button>  
+    </form>  
+  
+    <div class="register">  
+      Don't have an account? <a href="#">Register Here</a>  
+    </div>  
+  
+    <div class="note">  
+      Secure login • Powered by Telecel Ghana  
+    </div>  
+  </div>  
+  
+  <script>  
+    document.getElementById('loginForm').addEventListener('submit', function(e) {  
+      e.preventDefault();  
+      const phone = document.getElementById('phone').value.trim();  
+        
+      if (phone.length > 8) {  
+        alert("✅ Login Successful!\n\nWelcome back to Telecel Play (Demo only)");  
+      } else {  
+        alert("Please enter a valid Telecel number");  
+      }  
+    });  
+  </script>  
+</body>  
+</html>  
